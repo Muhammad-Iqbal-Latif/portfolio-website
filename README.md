@@ -5,16 +5,18 @@
 **Interactive 3D WebGL portfolio website of Muhammad Iqbal Latif**  
 *Final-year B.S. Cyber Security candidate · CRTA-certified Red-Team Operator · Builder of DeepGuard*
 
+[![Live Demo](https://img.shields.io/badge/Live_Site-blueserpent.vercel.app-F3681E?style=flat-square&logo=vercel&logoColor=white)](https://blueserpent.vercel.app)
 [![React](https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=black)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Three.js](https://img.shields.io/badge/Three.js-R3F%20v9-000000?style=flat-square&logo=threedotjs&logoColor=white)](https://threejs.org/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 [![Vite](https://img.shields.io/badge/Vite-7-646CFF?style=flat-square&logo=vite&logoColor=white)](https://vite.dev/)
-[![Vercel](https://img.shields.io/badge/Deploy-Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://vercel.com/)
+
+**[Visit Live Portfolio → blueserpent.vercel.app](https://blueserpent.vercel.app)**
 
 <br />
 
-![The Blue Serpent Portfolio Hero Preview](docs/media/preview-hero.png)
+[![The Blue Serpent Portfolio Hero Preview](docs/media/preview-hero.png)](https://blueserpent.vercel.app)
 
 </div>
 
@@ -203,5 +205,6 @@ npx vercel --prod   # build and publish to production
 
 **Muhammad Iqbal Latif**  
 Islamabad, Pakistan  
+- **Portfolio:** [blueserpent.vercel.app](https://blueserpent.vercel.app)
 - **Email:** [fa23-bct-026@isbstudent.comsats.edu.pk](mailto:fa23-bct-026@isbstudent.comsats.edu.pk)
 - **GitHub:** [@Muhammad-Iqbal-Latif](https://github.com/Muhammad-Iqbal-Latif)
